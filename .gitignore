@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Local database and uploaded audio (do not publish private recordings)
+*.db
+uploads/*
+!uploads/.gitkeep

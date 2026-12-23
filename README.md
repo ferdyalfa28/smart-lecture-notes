@@ -24,3 +24,9 @@ Aplikasi menggunakan FFmpeg/ffprobe melalui pydub untuk membaca dan memotong aud
 
 ## Catatan akademik
 Ringkasan dan kuis pada versi ini menggunakan metode ekstraktif/berbasis aturan, bukan LLM generatif. Evaluasi WER perlu teks referensi manual dari audio yang sama. Penilaian mahasiswa perlu dikumpulkan dari minimal 5 mahasiswa. Deployment ke hosting publik belum dilakukan.
+
+## Deploy ke Streamlit Community Cloud
+- Pastikan `app.py`, `requirements.txt`, dan `packages.txt` berada di folder utama repository.
+- `packages.txt` memasang FFmpeg di server Linux.
+- `audioop-lts` membantu kompatibilitas pydub pada Python 3.13+.
+- File database lokal dan audio upload dikecualikan dari Git melalui `.gitignore`.
